@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f6f7fb}
+.card{border:none;border-radius:1rem}.card-header{background:#fff;border-bottom:1px solid #eee;border-top-left-radius:1rem;border-top-right-radius:1rem}
+.table>tbody>tr>td,.table>thead>tr>th{vertical-align:middle}
+.badge-level{border-radius:999px;padding:.35rem .6rem}
+.badge-low{background:#e6f4ea;color:#137333}
+.badge-medium{background:#fff4e5;color:#b4690e}
+.badge-high{background:#fde7e9;color:#c5221f}
+.badge-critical{background:#fde1e1;color:#a50e0e;border:1px solid #a50e0e22}
+.matrix{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem}
+.matrix .cell{aspect-ratio:1;border-radius:.5rem;display:flex;align-items:center;justify-content:center;font-weight:600}
+.cell-1{background:#e8f5e9}.cell-2{background:#f1f8e9}.cell-3{background:#fffde7}.cell-4{background:#fff3e0}.cell-5{background:#ffebee}
+.cell strong{font-size:1.1rem}
